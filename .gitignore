@@ -1,0 +1,12 @@
+# Python virtual environments and generated files
+backend/venv/
+backend/.venv/
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+backend/.env
+
+# Streamlit cache
+.streamlit/
